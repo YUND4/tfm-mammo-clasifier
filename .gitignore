@@ -1,0 +1,82 @@
+# ========================================
+# TFM Mammography Classifier - .gitignore
+# ========================================
+
+# ----- Modelos y pesos -----
+*.pt
+*.pth
+*.onnx
+*.engine
+*.torchscript
+modelos_finales/
+
+# ----- Datasets y datos procesados -----
+work/
+VinDr-Mammo/
+CMMD/
+datasets/
+*.dicom
+*.dcm
+
+# ----- Cache y temporales -----
+__pycache__/
+*.py[cod]
+*$py.class
+*.cache
+.cache/
+*.log
+*.tmp
+*.temp
+
+# ----- Jupyter Notebooks checkpoints -----
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ----- Entorno virtual -----
+.venv/
+venv/
+ENV/
+env/
+.env
+
+# ----- IDE y editores -----
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# ----- Sistema operativo -----
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+
+# ----- Ultralytics/YOLO -----
+runs/
+*.yaml.lock
+
+# ----- Imágenes generadas (análisis) -----
+# Descomentar si no quieres subir las imágenes de análisis
+# *.png
+# *.jpg
+# *.jpeg
+
+# ----- Archivos grandes -----
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# ----- Otros -----
+*.bak
+*.orig
+.hypothesis/
+.pytest_cache/
+htmlcov/
+.coverage
+.coverage.*
